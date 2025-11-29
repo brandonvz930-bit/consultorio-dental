@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+    background: #fafafa;
+}
+
+header {
+    background: #00a98f;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    background: #e4f7f3;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.formulario {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+}
+
+input,
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #00a98f;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

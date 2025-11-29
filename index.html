@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultorio Dental</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Consultorio Dental</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="#cita">Agendar cita</a>
+        </nav>
+    </header>
+    <section class="hero">
+        <h2>Bienvenido</h2>
+        <p>Sistema  para el consultorio dental.</p>
+    </section>
+
+    <section id="cita" class="formulario">
+        <h3>Agenda tu cita</h3>
+
+        <form id="form-cita">
+
+            <label>Nombre completo:
+                <input type="text" id="nombre" required>
+            </label>
+
+            <label>Teléfono:
+                <input type="tel" id="telefono" required maxlength="10">
+            </label>
+
+            <label>Correo:
+                <input type="email" id="correo" required>
+            </label>
+
+            <label>Servicio:
+                <select id="servicio" required>
+                    <option value="">Selecciona</option>
+                    <option>Consulta</option>
+                    <option>Ortodoncia</option>
+                    <option>Limpieza dental</option>
+                </select>
+            </label>
+
+            <button type="submit">Enviar</button>
+            <p id="mensaje"></p>
+
+        </form>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
